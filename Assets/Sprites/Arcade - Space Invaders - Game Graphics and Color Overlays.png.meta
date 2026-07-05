@@ -1,0 +1,2254 @@
+fileFormatVersion: 2
+guid: 41f06996fa8ae1c47a6529fd3b7a35cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8988767761433854801
+    second: Arcade - Space Invaders - Game Graphics and Color Overlays_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 8
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 118
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1538fbc87a48ebc70800000000000000
+      internalID: 8988767761433854801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 118
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45350f2d6cea8d84daf6ec0d4c103a4c
+      internalID: 160347535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_2
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 118
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 083b4019c85062f4ca99020d83004ebf
+      internalID: -384450232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 118
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae3f3be04b87b774b913edad74256169
+      internalID: 2122220230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 108
+        width: 16
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b334fdc26cddf4f8e01d1bce44ddd8
+      internalID: 1673418416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 108
+        width: 16
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 050f0dcc81f7a444aa60a3059cfc0ff2
+      internalID: -21503469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 80
+        width: 16
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f1084c627b94eb4e88c8d4e0f0c982a
+      internalID: -1213049318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_7
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 81
+        width: 22
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2744fa4a829fb9e418ff21c9b1609603
+      internalID: 114576164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_8
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 81
+        width: 25
+        height: 16
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1ddfd1bf28ad344baf05c7b1ee273e
+      internalID: 1079976453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 100
+        width: 3
+        height: 7
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bff48cfd9420f6f4e8cc6f568ef99e40
+      internalID: -1896247720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 100
+        width: 3
+        height: 7
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a15c6d6c8390746854c1e47563bbf3
+      internalID: -624108658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 99
+        width: 9
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 4, w: 4}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 877a3942d85e2c3418b460187fd7eb69
+      internalID: -1108339033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 51
+        width: 10
+        height: 8
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4bba7f0eee55d9438d7f06b1a8eaadd
+      internalID: -1430891426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fb1d879f265a04db83e09149a82f19
+      internalID: -1679427636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_14
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4196732bf1674643a2c12c04ba181e7
+      internalID: -1510558278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1ed20eb700289488d3290ba5d37bb9
+      internalID: 1356582743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_16
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4baf00e42334e445aeff2b3dc394c0c
+      internalID: 1786585099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b88caf15749f44d878ee4b002cfce8
+      internalID: -233109278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_18
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c218d2ca0b0c38c40a7bd33187e4c269
+      internalID: -1666384140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_19
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 187184f2673616e41b3648bfeece91bd
+      internalID: 1443131992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_20
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f1674ba990d54949804eb79999ca347
+      internalID: 1691877278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_21
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 99
+        width: 7
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38171bbf99690a41927aa70428518b8
+      internalID: -263975158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 71
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c15c23100300c42b40f2abd9fa353b
+      internalID: 385890396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_23
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 71
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddea59049112f1f41b8510430425444d
+      internalID: -1808410723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_24
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 71
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8afead3ad0a13cd48b9599e997f467a6
+      internalID: 977037148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 71
+        width: 3
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ff078a8e5f0034091c0c4fe6920b7b
+      internalID: -454802258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_26
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 71
+        width: 9
+        height: 9
+      alignment: 9
+      pivot: {x: -0.7267031, y: -0.18752415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d33149047800b8d49ab8421e0e8e05e9
+      internalID: -26065917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 61
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f97adae2e6c6cd4db37b4c62cb3afbc
+      internalID: 915097822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_28
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 61
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55f46d69feebc9489e1e5b6b52a7406
+      internalID: 351492069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_29
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 61
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c3083a3bb7b584fb620701f1ffe5f2
+      internalID: -994612498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_30
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 61
+        width: 17
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b628dfeb4c446d4282c21254278a498
+      internalID: 1922450238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 61
+        width: 9
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1336b288441377f44906b893d3080fac
+      internalID: 638464000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 61
+        width: 9
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b34e0a08e4f1131438d3c7adb4cba0a5
+      internalID: -810554067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 9
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 5, y: 0, z: 4, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc88b9e5faa79143bd067dd257f7c83
+      internalID: 861301127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_34
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 99
+        width: 3
+        height: 8
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc2e30ea4927474790b4673332f47c6
+      internalID: -326138510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_35
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 99
+        width: 3
+        height: 9
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d161c705f6c9b7c4c9f6a05d25e61205
+      internalID: 374371912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_36
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 99
+        width: 4
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 4, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6929cfcde6414c41b8117cb0c5278dc
+      internalID: 880807100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_37
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f27a6bcad2a4cf45b77d03b43aad4a5
+      internalID: -1830962374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_38
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5558e203aa8a0e49a4ea55b86953fa5
+      internalID: 225563904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_39
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7526a5b8701b904d91d9991d463a68a
+      internalID: 818712094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_40
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b045da44b53c6418027c0d69776971
+      internalID: -1717891441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_41
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008bf0bd268d36b4291a9d30ee28ae0e
+      internalID: 638541222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_42
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 50
+        width: 10
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6713bf3989d19d946a5f3825cf385f8a
+      internalID: -2127406060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_43
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.40325928}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9057889949671c745bc6d061b30d8f68
+      internalID: -1569953597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 40
+        width: 10
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f87d712f0a6744785e6b9983712491
+      internalID: -1497240163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_45
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8010b42237dfed64983869c0582c63c0
+      internalID: 2071259611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_46
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201e014b7cb4f284aafa31d945ab7f50
+      internalID: 1577022755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_47
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1db54aab7ea68304fb74cb86533c1cd1
+      internalID: -2011495396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_48
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc1f66fcd853d1419127922825b08d9
+      internalID: -1625843274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_49
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6179c88b17109498e868ef74be843f
+      internalID: 1851812394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_50
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4636a62a454c974db24ed87066aa328
+      internalID: 55611400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_51
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 40
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbf38d61150dc2f40821f0e1a5959cc7
+      internalID: 1338664196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_52
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df016d58f23eb647a2633b2678b6e9a
+      internalID: -1925978352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_53
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e49329ce57c65c46a919a60bab0a5a0
+      internalID: 2009322805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_54
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64db4c2e7af133b4fb602b4a6aea10bd
+      internalID: -1846852988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_55
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d41f7d402216584499507fec6cc3c568
+      internalID: -505694440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_56
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 160a5bdfcc9fbdf419f4687771adf770
+      internalID: -1060524517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_57
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07d0379f02b38a44893071c2cc8bb4d
+      internalID: 901646741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_58
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67303becbede39e438c6275fa4e4b907
+      internalID: -952817248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_59
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 30
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0745e49cd8b03b54f89ed6af95a160ee
+      internalID: -1867621049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bec68c904e26d054aa4dc3e5b518e9c4
+      internalID: -533339334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_61
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 979a000ffa8ee6e4abce30ba47a32173
+      internalID: -1852285012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_62
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a8aa5f309c0914c92b8d00d4d86192
+      internalID: -1213979055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_63
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62fe070ddc3920443939519be40424d0
+      internalID: -1232651382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_64
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfebaeece1ed4cc44aa32d44e56600ca
+      internalID: -137413589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_65
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0de6a469870b65d4aa11cb9e91704dea
+      internalID: 1333017315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_66
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eec18ff53e723248bb002967eb1ba16
+      internalID: -865591912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_67
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 20
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208ae7d3e5eae9d4f8539582aa6fb9fa
+      internalID: -2078601579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 678da448c3c91d748be406fa7772ee51
+      internalID: 871958669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_69
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07418f0f2bbe5f4096d3dd0df9bb2d9
+      internalID: 782628237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_70
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a5c8b89118ad749bae619a5054954a
+      internalID: -1274537122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_71
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f75068e71c82c22449f81ca9b2044b6a
+      internalID: 1890431917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_72
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305b4f819c0f7424d9ddbd457319aa80
+      internalID: 538877496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_73
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69212a302e514e54f9f0b3c2170ba82f
+      internalID: -1606599866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_74
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5a952b28c16834ca1642d2845ac65b
+      internalID: -1860798615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_75
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 10
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e6a6adb54cdb346b9d74017d085b99
+      internalID: -410282704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2757ce4f783f7dc4aac329634a151260
+      internalID: -1061259581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_77
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39905a2934dd72b478995e280a791bed
+      internalID: -905486745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e826d000d9d759e4d94d2784542496c4
+      internalID: -619556273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_79
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4121d45f935f0bb449ce58f9b0c6847e
+      internalID: -947630558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_80
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8eefdc85c041640a9ce9cf61b69350
+      internalID: 2098855923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_81
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 50
+        width: 9
+        height: 10
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44d09c71bc91d4f4b9ee290db27b13ba
+      internalID: -1776238941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82474fe81efd0874aa67f6df53c8d640
+      internalID: -503110842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_83
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53b9665225ad7a84b817f8541faa6a3e
+      internalID: 1108385133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_84
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bead2e4ebf29584bb43f92ca50d193f
+      internalID: 920954059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_85
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f101ed4f07c300b4c8fd61b29cacab60
+      internalID: -1248753210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_86
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 99
+        width: 5
+        height: 9
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f456ecf963ea354fa6c84d412d26f26
+      internalID: -961679990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_87
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 109
+        width: 16
+        height: 8
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e103fdc6eeb4fb64ea3037e6c58a14e7
+      internalID: 1153665522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_88
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 109
+        width: 16
+        height: 8
+      alignment: 9
+      pivot: {x: -0.58801675, y: -0.20618477}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2cfd6f800e72a44591e11ef4e49cd71
+      internalID: 787797914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_89
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 98
+        width: 1
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ce3d5169dcfbe4eb9fbd69b68990d4
+      internalID: 537295897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - Space Invaders - Game Graphics and Color Overlays_90
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 71
+        width: 9
+        height: 9
+      alignment: 9
+      pivot: {x: -0.7267031, y: -0.18752415}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79ca651f3b5900241bb843d523319357
+      internalID: 1359516103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8625397113b7d084b943f32d382433f6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Arcade - Space Invaders - Game Graphics and Color Overlays_0: 8988767761433854801
+      Arcade - Space Invaders - Game Graphics and Color Overlays_1: 160347535
+      Arcade - Space Invaders - Game Graphics and Color Overlays_10: -624108658
+      Arcade - Space Invaders - Game Graphics and Color Overlays_11: -1108339033
+      Arcade - Space Invaders - Game Graphics and Color Overlays_12: -1430891426
+      Arcade - Space Invaders - Game Graphics and Color Overlays_13: -1679427636
+      Arcade - Space Invaders - Game Graphics and Color Overlays_14: -1510558278
+      Arcade - Space Invaders - Game Graphics and Color Overlays_15: 1356582743
+      Arcade - Space Invaders - Game Graphics and Color Overlays_16: 1786585099
+      Arcade - Space Invaders - Game Graphics and Color Overlays_17: -233109278
+      Arcade - Space Invaders - Game Graphics and Color Overlays_18: -1666384140
+      Arcade - Space Invaders - Game Graphics and Color Overlays_19: 1443131992
+      Arcade - Space Invaders - Game Graphics and Color Overlays_2: -384450232
+      Arcade - Space Invaders - Game Graphics and Color Overlays_20: 1691877278
+      Arcade - Space Invaders - Game Graphics and Color Overlays_21: -263975158
+      Arcade - Space Invaders - Game Graphics and Color Overlays_22: 385890396
+      Arcade - Space Invaders - Game Graphics and Color Overlays_23: -1808410723
+      Arcade - Space Invaders - Game Graphics and Color Overlays_24: 977037148
+      Arcade - Space Invaders - Game Graphics and Color Overlays_25: -454802258
+      Arcade - Space Invaders - Game Graphics and Color Overlays_26: -26065917
+      Arcade - Space Invaders - Game Graphics and Color Overlays_27: 915097822
+      Arcade - Space Invaders - Game Graphics and Color Overlays_28: 351492069
+      Arcade - Space Invaders - Game Graphics and Color Overlays_29: -994612498
+      Arcade - Space Invaders - Game Graphics and Color Overlays_3: 2122220230
+      Arcade - Space Invaders - Game Graphics and Color Overlays_30: 1922450238
+      Arcade - Space Invaders - Game Graphics and Color Overlays_31: 638464000
+      Arcade - Space Invaders - Game Graphics and Color Overlays_32: -810554067
+      Arcade - Space Invaders - Game Graphics and Color Overlays_33: 861301127
+      Arcade - Space Invaders - Game Graphics and Color Overlays_34: -326138510
+      Arcade - Space Invaders - Game Graphics and Color Overlays_35: 374371912
+      Arcade - Space Invaders - Game Graphics and Color Overlays_36: 880807100
+      Arcade - Space Invaders - Game Graphics and Color Overlays_37: -1830962374
+      Arcade - Space Invaders - Game Graphics and Color Overlays_38: 225563904
+      Arcade - Space Invaders - Game Graphics and Color Overlays_39: 818712094
+      Arcade - Space Invaders - Game Graphics and Color Overlays_4: 1673418416
+      Arcade - Space Invaders - Game Graphics and Color Overlays_40: -1717891441
+      Arcade - Space Invaders - Game Graphics and Color Overlays_41: 638541222
+      Arcade - Space Invaders - Game Graphics and Color Overlays_42: -2127406060
+      Arcade - Space Invaders - Game Graphics and Color Overlays_43: -1569953597
+      Arcade - Space Invaders - Game Graphics and Color Overlays_44: -1497240163
+      Arcade - Space Invaders - Game Graphics and Color Overlays_45: 2071259611
+      Arcade - Space Invaders - Game Graphics and Color Overlays_46: 1577022755
+      Arcade - Space Invaders - Game Graphics and Color Overlays_47: -2011495396
+      Arcade - Space Invaders - Game Graphics and Color Overlays_48: -1625843274
+      Arcade - Space Invaders - Game Graphics and Color Overlays_49: 1851812394
+      Arcade - Space Invaders - Game Graphics and Color Overlays_5: -21503469
+      Arcade - Space Invaders - Game Graphics and Color Overlays_50: 55611400
+      Arcade - Space Invaders - Game Graphics and Color Overlays_51: 1338664196
+      Arcade - Space Invaders - Game Graphics and Color Overlays_52: -1925978352
+      Arcade - Space Invaders - Game Graphics and Color Overlays_53: 2009322805
+      Arcade - Space Invaders - Game Graphics and Color Overlays_54: -1846852988
+      Arcade - Space Invaders - Game Graphics and Color Overlays_55: -505694440
+      Arcade - Space Invaders - Game Graphics and Color Overlays_56: -1060524517
+      Arcade - Space Invaders - Game Graphics and Color Overlays_57: 901646741
+      Arcade - Space Invaders - Game Graphics and Color Overlays_58: -952817248
+      Arcade - Space Invaders - Game Graphics and Color Overlays_59: -1867621049
+      Arcade - Space Invaders - Game Graphics and Color Overlays_6: -1213049318
+      Arcade - Space Invaders - Game Graphics and Color Overlays_60: -533339334
+      Arcade - Space Invaders - Game Graphics and Color Overlays_61: -1852285012
+      Arcade - Space Invaders - Game Graphics and Color Overlays_62: -1213979055
+      Arcade - Space Invaders - Game Graphics and Color Overlays_63: -1232651382
+      Arcade - Space Invaders - Game Graphics and Color Overlays_64: -137413589
+      Arcade - Space Invaders - Game Graphics and Color Overlays_65: 1333017315
+      Arcade - Space Invaders - Game Graphics and Color Overlays_66: -865591912
+      Arcade - Space Invaders - Game Graphics and Color Overlays_67: -2078601579
+      Arcade - Space Invaders - Game Graphics and Color Overlays_68: 871958669
+      Arcade - Space Invaders - Game Graphics and Color Overlays_69: 782628237
+      Arcade - Space Invaders - Game Graphics and Color Overlays_7: 114576164
+      Arcade - Space Invaders - Game Graphics and Color Overlays_70: -1274537122
+      Arcade - Space Invaders - Game Graphics and Color Overlays_71: 1890431917
+      Arcade - Space Invaders - Game Graphics and Color Overlays_72: 538877496
+      Arcade - Space Invaders - Game Graphics and Color Overlays_73: -1606599866
+      Arcade - Space Invaders - Game Graphics and Color Overlays_74: -1860798615
+      Arcade - Space Invaders - Game Graphics and Color Overlays_75: -410282704
+      Arcade - Space Invaders - Game Graphics and Color Overlays_76: -1061259581
+      Arcade - Space Invaders - Game Graphics and Color Overlays_77: -905486745
+      Arcade - Space Invaders - Game Graphics and Color Overlays_78: -619556273
+      Arcade - Space Invaders - Game Graphics and Color Overlays_79: -947630558
+      Arcade - Space Invaders - Game Graphics and Color Overlays_8: 1079976453
+      Arcade - Space Invaders - Game Graphics and Color Overlays_80: 2098855923
+      Arcade - Space Invaders - Game Graphics and Color Overlays_81: -1776238941
+      Arcade - Space Invaders - Game Graphics and Color Overlays_82: -503110842
+      Arcade - Space Invaders - Game Graphics and Color Overlays_83: 1108385133
+      Arcade - Space Invaders - Game Graphics and Color Overlays_84: 920954059
+      Arcade - Space Invaders - Game Graphics and Color Overlays_85: -1248753210
+      Arcade - Space Invaders - Game Graphics and Color Overlays_86: -961679990
+      Arcade - Space Invaders - Game Graphics and Color Overlays_87: 1153665522
+      Arcade - Space Invaders - Game Graphics and Color Overlays_88: 787797914
+      Arcade - Space Invaders - Game Graphics and Color Overlays_89: 537295897
+      Arcade - Space Invaders - Game Graphics and Color Overlays_9: -1896247720
+      Arcade - Space Invaders - Game Graphics and Color Overlays_90: 1359516103
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
